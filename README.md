@@ -2,7 +2,7 @@
 
 北京建筑大学 人工智能本科 · 2027 届 · 方向：**AI Agent / 大模型应用开发**
 
-我做能上线、可评测、有安全边界的 Agent 系统。独立交付过一套企业 Agent 系统，开源了两个 Agent 项目。
+让 Agent 不乱说、不乱动。独立做出一套已投入使用的企业 Agent 系统，开源了两个 Agent 项目。
 
 **[作品集](https://liuyusheng-ai.github.io)** · **[简历](https://liuyusheng-ai.github.io/resume.pdf)** · liuyusheng_ai@163.com
 
@@ -18,7 +18,7 @@
 
 - 用中文提问，生成 SQL，检查后在只读连接上执行，报错时带着原因重写。
 - 对抗 SQL 拦下 52/52，BIRD 的 500 条标准 SQL 误拦 0 条。
-- BIRD Mini-Dev 149 题，本地 4B 模型执行准确率 37.6%。能跑出结果的有 133 题，答对的 56 题。
+- BIRD Mini-Dev 149 题，本地 4B 模型执行准确率 37.6%，和官方旧榜上的 GPT-3.5（38.0%）差不多。能跑出结果的有 133 题，答对的 56 题。
 
 **[多 Agent 上市公司研究系统](https://github.com/liuyusheng-ai/langgraph-multi-agent-equity-research)** · 进行中
 
@@ -28,7 +28,7 @@
 
 - RAG 知识库（444 份资料）加基于 ReAct 和 Skill 路由的业务 Agent，服务兽医、育肥、财务等岗位。
 - 财务数据按岗位三级授权，金额由程序计算，模型只负责解释。
-- 真实模型评测 60 条，通过 59 条，高风险问题拦截 22/22。
+- 系统评测 60 条，通过 59 条；其中 22 条高风险问题全部拦下。
 
 ### 技术栈
 
